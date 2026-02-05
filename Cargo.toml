@@ -1,0 +1,11 @@
+[package]
+name = "doomtui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ftui = { path = "tmp/frankentui/crates/ftui" }
+ftui-runtime = { path = "tmp/frankentui/crates/ftui-runtime" }
+
+[build-dependencies]
+cc = "1"
